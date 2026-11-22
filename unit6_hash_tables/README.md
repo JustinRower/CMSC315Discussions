@@ -2,7 +2,22 @@
 
 ## Overview
 
-This assignment uses Python dictionaries to demonstrate hash table behavior.
+This project uses Python's built-in dictionary (`dict`) to demonstrate how a hash table works. Each section of `unit6_discussion.py` performs one operation and explains in comments how it relates to hashing.
+
+## Running the Program
+
+```
+python unit6_discussion.py
+```
+
+## What the Program Does
+
+- **Create:** builds a dictionary of fruit names and numbers.
+- **Lookup:** retrieves values by key.
+- **Update:** changes the value of an existing key and prints the dictionary before and after.
+- **Delete:** removes a key-value pair and prints the dictionary before and after.
+- **Edge cases:** looks up and deletes a missing key safely using `.get()` and `.pop()`.
+- **Real-world scenario:** uses a phone book, with names as keys and phone numbers as values.
 
 ## Learning Objectives
 
